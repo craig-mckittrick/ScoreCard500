@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "scoreCard500", "scoreCard500\scoreCard500.csproj", "{ED94FC2D-B6C8-98CB-009D-130DB02F20AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED94FC2D-B6C8-98CB-009D-130DB02F20AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED94FC2D-B6C8-98CB-009D-130DB02F20AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED94FC2D-B6C8-98CB-009D-130DB02F20AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED94FC2D-B6C8-98CB-009D-130DB02F20AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E1E11B5-B600-4BC7-9E66-B80046A17390}
+	EndGlobalSection
+EndGlobal
