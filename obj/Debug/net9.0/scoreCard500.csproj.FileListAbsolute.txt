@@ -1,0 +1,14 @@
+E:\Visual Basic Projects\MSSA\ScoreCard500\bin\Debug\net9.0\scoreCard500.exe
+E:\Visual Basic Projects\MSSA\ScoreCard500\bin\Debug\net9.0\scoreCard500.deps.json
+E:\Visual Basic Projects\MSSA\ScoreCard500\bin\Debug\net9.0\scoreCard500.runtimeconfig.json
+E:\Visual Basic Projects\MSSA\ScoreCard500\bin\Debug\net9.0\scoreCard500.dll
+E:\Visual Basic Projects\MSSA\ScoreCard500\bin\Debug\net9.0\scoreCard500.pdb
+E:\Visual Basic Projects\MSSA\ScoreCard500\obj\Debug\net9.0\scoreCard500.GeneratedMSBuildEditorConfig.editorconfig
+E:\Visual Basic Projects\MSSA\ScoreCard500\obj\Debug\net9.0\scoreCard500.AssemblyInfoInputs.cache
+E:\Visual Basic Projects\MSSA\ScoreCard500\obj\Debug\net9.0\scoreCard500.AssemblyInfo.cs
+E:\Visual Basic Projects\MSSA\ScoreCard500\obj\Debug\net9.0\scoreCard500.csproj.CoreCompileInputs.cache
+E:\Visual Basic Projects\MSSA\ScoreCard500\obj\Debug\net9.0\scoreCard500.dll
+E:\Visual Basic Projects\MSSA\ScoreCard500\obj\Debug\net9.0\refint\scoreCard500.dll
+E:\Visual Basic Projects\MSSA\ScoreCard500\obj\Debug\net9.0\scoreCard500.pdb
+E:\Visual Basic Projects\MSSA\ScoreCard500\obj\Debug\net9.0\scoreCard500.genruntimeconfig.cache
+E:\Visual Basic Projects\MSSA\ScoreCard500\obj\Debug\net9.0\ref\scoreCard500.dll
